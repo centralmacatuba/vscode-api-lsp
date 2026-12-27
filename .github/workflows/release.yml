@@ -6,6 +6,7 @@ on:
 
 permissions:
   contents: write
+  id-token: write
 
 jobs:
   release:
@@ -25,13 +26,13 @@ jobs:
         with:
           files: "*.vsix"
           generate_release_notes: true
-      - name: Publicar no VS Code Marketplace
-        if: ${{ secrets.VSCE_PAT != '' }}
-        env:
-          VSCE_PAT: ${{ secrets.VSCE_PAT }}
-        run: npx vsce publish --pat "$VSCE_PAT"
-      - name: Publicar no Open VSX
+      - name: Publicar no VS Code Marketplace (Trusted Publishing)
+        run: npx vsce publish --oidc --packagePath *.vsix
+      - name: Publicar no Open VSX (token, primeira versão)
         if: ${{ secrets.OVSX_PAT != '' }}
         env:
           OVSX_PAT: ${{ secrets.OVSX_PAT }}
-        run: npx ovsx publish *.vsix --pat "$OVSX_PAT"
+        run: npx ovsx publish *.vsix
+      - name: Publicar no Open VSX (Trusted Publishing)
+        if: ${{ secrets.OVSX_PAT == '' }}
+        run: npx ovsx publish --trusted-publishing --packagePath *.vsix
