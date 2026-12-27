@@ -1,1 +1,125 @@
-{"activationEvents":["onLanguage:http","onLanguage:rest","onLanguage:typescript","onLanguage:typescriptreact","onLanguage:javascript","onLanguage:javascriptreact","workspaceContains:**/*.http","workspaceContains:**/*.rest"],"author":"Desenvolvedor EE <desenvolvedor.ee@desenvolvedoree.qzz.io> (https://desenvolvedoree.qzz.io)","bugs":{"url":"https://github.com/centralmacatuba/vscode-api-lsp/issues"},"categories":["Programming Languages","Linters","Snippets"],"contributes":{"commands":[{"command":"centralMacatuba.apiLsp.restart","title":"Central Macatuba API LSP: Reiniciar servidor"}],"configuration":{"properties":{"centralMacatuba.apiLsp.debug":{"default":false,"markdownDescription":"Liga logs de diagnóstico sanitizados do servidor (fonte e contagem de operações do contrato, índice da SDK e recargas), sem conteúdo de documentos nem credenciais.","type":"boolean"},"centralMacatuba.apiLsp.openapiPath":{"default":"","markdownDescription":"Caminho, relativo à raiz do workspace, de um contrato OpenAPI local que substitui o da SDK `@centralmacatuba/api` instalada. Vazio usa o contrato da SDK.","type":"string"},"centralMacatuba.apiLsp.trace.server":{"default":"off","description":"Rastreia a comunicação JSON-RPC entre o VS Code e o servidor.","enum":["off","messages","verbose"],"type":"string"}},"title":"Central Macatuba API LSP"},"languages":[{"aliases":["HTTP","http"],"extensions":[".http"],"id":"http"},{"aliases":["REST","rest"],"extensions":[".rest"],"id":"rest"}]},"dependencies":{"@centralmacatuba/api-lsp":"0.1.3","vscode-languageclient":"^9.0.1"},"description":"Inteligência estática da API pública da Central Macatuba em arquivos .http/.rest e workspaces TypeScript/JavaScript, via Language Server Protocol.","devDependencies":{"@types/node":"^22.19.0","@types/vscode":"^1.90.0","@vscode/vsce":"^3.2.0","ovsx":"^0.10.0","typescript":"^5.9.3"},"displayName":"Central Macatuba API LSP","engines":{"vscode":"^1.90.0"},"galleryBanner":{"color":"#000000","theme":"dark"},"homepage":"https://github.com/centralmacatuba/vscode-api-lsp#readme","icon":"icon.png","keywords":["centralmacatuba","macatuba","api","lsp","language-server","openapi","http","rest"],"license":"MIT","main":"./out/extension.js","name":"centralmacatuba-api-lsp","publisher":"centralmacatuba","repository":{"type":"git","url":"https://github.com/centralmacatuba/vscode-api-lsp.git"},"scripts":{"compile":"tsc -p ./","package":"vsce package","publish:marketplace":"vsce publish","publish:openvsx":"ovsx publish","typecheck":"tsc --noEmit -p ./","watch":"tsc -watch -p ./"},"version":"0.1.0"}
+{
+  "name": "centralmacatuba-api-lsp",
+  "displayName": "Central Macatuba - API LSP",
+  "description": "Inteligência estática da API pública da Central Macatuba em arquivos .http/.rest e workspaces TypeScript/JavaScript, via Language Server Protocol.",
+  "version": "0.1.0",
+  "publisher": "centralmacatuba",
+  "license": "MIT",
+  "author": "Desenvolvedor EE <desenvolvedor.ee@desenvolvedoree.qzz.io> (https://desenvolvedoree.qzz.io)",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/centralmacatuba/vscode-api-lsp.git"
+  },
+  "homepage": "https://github.com/centralmacatuba/vscode-api-lsp#readme",
+  "bugs": {
+    "url": "https://github.com/centralmacatuba/vscode-api-lsp/issues"
+  },
+  "icon": "icon.png",
+  "galleryBanner": {
+    "color": "#000000",
+    "theme": "dark"
+  },
+  "engines": {
+    "vscode": "^1.90.0"
+  },
+  "categories": [
+    "Programming Languages",
+    "Linters",
+    "Snippets"
+  ],
+  "keywords": [
+    "centralmacatuba",
+    "macatuba",
+    "api",
+    "lsp",
+    "language-server",
+    "openapi",
+    "http",
+    "rest"
+  ],
+  "activationEvents": [
+    "onLanguage:http",
+    "onLanguage:rest",
+    "onLanguage:typescript",
+    "onLanguage:typescriptreact",
+    "onLanguage:javascript",
+    "onLanguage:javascriptreact",
+    "workspaceContains:**/*.http",
+    "workspaceContains:**/*.rest"
+  ],
+  "main": "./out/extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "centralMacatuba.apiLsp.restart",
+        "title": "Central Macatuba - API LSP: Reiniciar servidor"
+      }
+    ],
+    "configuration": {
+      "properties": {
+        "centralMacatuba.apiLsp.debug": {
+          "default": false,
+          "markdownDescription": "Liga logs de diagnóstico sanitizados do servidor (fonte e contagem de operações do contrato, índice da SDK e recargas), sem conteúdo de documentos nem credenciais.",
+          "type": "boolean"
+        },
+        "centralMacatuba.apiLsp.openapiPath": {
+          "default": "",
+          "markdownDescription": "Caminho, relativo à raiz do workspace, de um contrato OpenAPI local que substitui o da SDK `@centralmacatuba/api` instalada. Vazio usa o contrato da SDK.",
+          "type": "string"
+        },
+        "centralMacatuba.apiLsp.trace.server": {
+          "default": "off",
+          "description": "Rastreia a comunicação JSON-RPC entre o VS Code e o servidor.",
+          "enum": [
+            "off",
+            "messages",
+            "verbose"
+          ],
+          "type": "string"
+        }
+      },
+      "title": "Central Macatuba - API LSP"
+    },
+    "languages": [
+      {
+        "aliases": [
+          "HTTP",
+          "http"
+        ],
+        "extensions": [
+          ".http"
+        ],
+        "id": "http"
+      },
+      {
+        "aliases": [
+          "REST",
+          "rest"
+        ],
+        "extensions": [
+          ".rest"
+        ],
+        "id": "rest"
+      }
+    ]
+  },
+  "scripts": {
+    "compile": "tsc -p ./",
+    "package": "vsce package",
+    "publish:marketplace": "vsce publish",
+    "publish:openvsx": "ovsx publish",
+    "typecheck": "tsc --noEmit -p ./",
+    "watch": "tsc -watch -p ./"
+  },
+  "dependencies": {
+    "@centralmacatuba/api-lsp": "0.1.3",
+    "vscode-languageclient": "^9.0.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.19.0",
+    "@types/vscode": "^1.90.0",
+    "@vscode/vsce": "^3.2.0",
+    "ovsx": "^0.10.0",
+    "typescript": "^5.9.3"
+  }
+}
