@@ -89,7 +89,8 @@
         "extensions": [
           ".http"
         ],
-        "id": "http"
+        "id": "http",
+        "configuration": "./language-configuration.json"
       },
       {
         "aliases": [
@@ -99,7 +100,30 @@
         "extensions": [
           ".rest"
         ],
-        "id": "rest"
+        "id": "rest",
+        "configuration": "./language-configuration.json"
+      }
+    ],
+    "grammars": [
+      {
+        "language": "http",
+        "scopeName": "source.http",
+        "path": "./syntaxes/http.tmLanguage.json"
+      },
+      {
+        "language": "rest",
+        "scopeName": "source.http",
+        "path": "./syntaxes/http.tmLanguage.json"
+      }
+    ],
+    "snippets": [
+      {
+        "language": "http",
+        "path": "./snippets/http.json"
+      },
+      {
+        "language": "rest",
+        "path": "./snippets/http.json"
       }
     ]
   },
