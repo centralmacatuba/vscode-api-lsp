@@ -1,53 +1,57 @@
-# Central Macatuba API LSP — extensão VS Code
+# Central Macatuba API LSP
 
 Extensão do VS Code para o servidor de linguagem da API pública da
 **Central Macatuba** ([`@centralmacatuba/api-lsp`](https://github.com/centralmacatuba/api-lsp)),
-a ser publicada no **VS Code Marketplace** e no **Open VSX** a partir do
-mesmo `.vsix`.
+embutido na extensão — sem download na ativação.
 
 > A Central Macatuba é um projeto independente, desenvolvido pelo
 > Desenvolvedor EE (DevEE), sem vínculo com a Prefeitura Municipal de
 > Macatuba. Não é um canal oficial municipal.
 
-## Estado
+## Recursos
 
-- **Branch `principal`**: este planejamento.
-- **Branch `feat/vscode-extension`**: implementação inicial (wrapper fino
-  sobre o servidor embutido), aguardando revisão e merge.
-- Publicação nas lojas: pendente das contas de publisher (abaixo).
+Em arquivos `.http` e `.rest`, a partir do contrato OpenAPI da SDK
+`@centralmacatuba/api` instalada no workspace (ou de um contrato local):
 
-## Desenho
+- autocomplete de métodos, rotas, parâmetros e valores de enum (ex.: `retorno=blob|url`);
+- hover com a documentação da operação;
+- diagnósticos de rota, método e parâmetros inválidos, com correções rápidas (code actions);
+- símbolos do documento (requisições do arquivo).
 
-- Wrapper fino em TypeScript com `vscode-languageclient`; nenhuma lógica de
-  linguagem na extensão — tudo fica no servidor
-  [`@centralmacatuba/api-lsp`](https://www.npmjs.com/package/@centralmacatuba/api-lsp),
-  fixado como dependência e **embutido no `.vsix`** (sem download na ativação).
-- Ativação em `.http`/`.rest` e em TypeScript/JavaScript
-  (`typescript`, `typescriptreact`, `javascript`, `javascriptreact`).
-- Configurações espelhando as do servidor:
-  `centralMacatuba.apiLsp.openapiPath`, `centralMacatuba.apiLsp.debug` e
-  `centralMacatuba.apiLsp.trace.server`, enviadas em `initializationOptions`
-  e sincronizadas por `didChangeConfiguration`.
-- Comando **Central Macatuba API LSP: Reiniciar servidor**.
-- Identidade: publisher `centralmacatuba`, nome `centralmacatuba-api-lsp`,
-  exibição “Central Macatuba API LSP”, cores vermelho/preto/branco (`#FF0000`).
-- Versão inicial da extensão: **0.1.0**, com servidor 0.1.3 embutido.
-  Atualizações do servidor chegam por bump da dependência (Dependabot semanal).
+Em workspaces TypeScript/JavaScript, sobre as declarações públicas da SDK,
+sem executar código dela:
 
-## Publicação (passos manuais do mantenedor)
+- autocomplete de membros, hover, ir para definição e encontrar referências.
 
-1. **VS Code Marketplace**: criar a conta de publisher `centralmacatuba`
-   (Azure DevOps) e um PAT com escopo de publicação; publicar com
-   `npm run publish:marketplace` (`vsce publish`).
-2. **Open VSX**: criar a conta/namespace `centralmacatuba` (Eclipse) e um
-   token de acesso; publicar o mesmo `.vsix` com
-   `npm run publish:openvsx` (`ovsx publish`).
-3. Conferir a listagem nas duas lojas e registrar os links aqui e no
-   README do servidor.
+## Configuração
 
-## Fora do escopo
+| Configuração | Tipo | Padrão | Descrição |
+| --- | --- | --- | --- |
+| `centralMacatuba.apiLsp.openapiPath` | string | — | Caminho, relativo à raiz do workspace, de um contrato OpenAPI local que substitui o da SDK instalada. |
+| `centralMacatuba.apiLsp.debug` | boolean | `false` | Liga logs de diagnóstico sanitizados do servidor, sem conteúdo de documentos nem credenciais. |
+| `centralMacatuba.apiLsp.trace.server` | `off`/`messages`/`verbose` | `off` | Rastreia a comunicação JSON-RPC com o servidor. |
 
-- Lógica de linguagem na extensão (fica no servidor).
-- Gramática/syntax highlighting própria de `.http`/`.rest` além do registro
-  das extensões (avaliar depois, se houver demanda).
-- Telemetria.
+Comando: **Central Macatuba API LSP: Reiniciar servidor**.
+
+## Requisitos
+
+- VS Code 1.90 ou mais novo.
+- Para o contrato padrão, a SDK `@centralmacatuba/api` instalada no workspace;
+  sem ela, configure `centralMacatuba.apiLsp.openapiPath`. A extensão não
+  acessa repositórios remotos nem baixa especificações.
+
+## Desenvolvimento
+
+```sh
+npm install
+npm run compile
+npm run package   # gera o .vsix
+```
+
+O mesmo `.vsix` é publicado no VS Code Marketplace e no Open VSX.
+O servidor é o pacote [`@centralmacatuba/api-lsp`](https://www.npmjs.com/package/@centralmacatuba/api-lsp),
+fixado como dependência; atualizações chegam por bump dessa dependência.
+
+## Licença
+
+MIT.
