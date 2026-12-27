@@ -22,6 +22,19 @@
   "engines": {
     "vscode": "^1.90.0"
   },
+  "extensionKind": [
+    "workspace"
+  ],
+  "capabilities": {
+    "untrustedWorkspaces": {
+      "supported": "limited",
+      "description": "Em workspace não confiável, o servidor não carrega contrato local nem a SDK do workspace; recursos que dependem deles ficam indisponíveis."
+    },
+    "virtualWorkspaces": {
+      "supported": false,
+      "description": "O servidor lê o contrato OpenAPI e as declarações da SDK do sistema de arquivos local."
+    }
+  },
   "categories": [
     "Programming Languages",
     "Linters",

@@ -1,3 +1,8 @@
+<p align="center"><img src="https://raw.githubusercontent.com/centralmacatuba/vscode-api-lsp/feat/vscode-extension/assets/logo.png" alt="Central Macatuba - API LSP" width="640"></p>
+
+[![Servidor embutido](https://img.shields.io/badge/servidor-%40centralmacatuba%2Fapi--lsp%200.1.3-red)](https://www.npmjs.com/package/@centralmacatuba/api-lsp)
+[![Licença](https://img.shields.io/badge/licen%C3%A7a-MIT-black)](LICENSE)
+
 # Central Macatuba - API LSP
 
 Extensão do VS Code para o servidor de linguagem da API pública da
@@ -55,3 +60,7 @@ fixado como dependência; atualizações chegam por bump dessa dependência.
 ## Licença
 
 MIT.
+
+## Suporte
+
+Veja [SUPPORT.md](SUPPORT.md).
