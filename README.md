@@ -1,4 +1,4 @@
-# Central Macatuba API LSP
+# Central Macatuba - API LSP
 
 Extensão do VS Code para o servidor de linguagem da API pública da
 **Central Macatuba** ([`@centralmacatuba/api-lsp`](https://github.com/centralmacatuba/api-lsp)),
@@ -31,7 +31,7 @@ sem executar código dela:
 | `centralMacatuba.apiLsp.debug` | boolean | `false` | Liga logs de diagnóstico sanitizados do servidor, sem conteúdo de documentos nem credenciais. |
 | `centralMacatuba.apiLsp.trace.server` | `off`/`messages`/`verbose` | `off` | Rastreia a comunicação JSON-RPC com o servidor. |
 
-Comando: **Central Macatuba API LSP: Reiniciar servidor**.
+Comando: **Central Macatuba - API LSP: Reiniciar servidor**.
 
 ## Requisitos
 
