@@ -2,7 +2,7 @@ name: CI
 
 on:
   push:
-    branches: [principal]
+    branches: [principal, feat/vscode-extension]
   pull_request:
     branches: [principal]
 
@@ -21,7 +21,7 @@ jobs:
       - run: npm ci
       - run: npm run typecheck
       - run: npm run compile
-        - run: npm test
+      - run: npm test
       - run: npx vsce package
       - uses: actions/upload-artifact@v6
         with:
