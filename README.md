@@ -14,7 +14,13 @@ mesmo `.vsix`.
 - **Branch `principal`**: este planejamento.
 - **Branch `feat/vscode-extension`**: implementação inicial (wrapper fino
   sobre o servidor embutido), aguardando revisão e merge.
-- Publicação nas lojas: pendente das contas de publisher (abaixo).
+- Publicação nas lojas: publisher do Marketplace criado
+  (https://marketplace.visualstudio.com/publishers/centralmacatuba) e
+  namespace do Open VSX criado (https://open-vsx.org/namespace/centralmacatuba,
+  ainda não verificado), com issue de ownership aberta
+  (https://github.com/EclipseFdn/open-vsx.org/issues/18005).
+  Publicação por Trusted Publishing (OIDC) nas duas lojas; a primeira
+  versão do Open VSX ainda usa token.
 
 ## Desenho
 
