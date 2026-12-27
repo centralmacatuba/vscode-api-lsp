@@ -11,6 +11,8 @@ permissions:
 jobs:
   release:
     runs-on: ubuntu-latest
+    env:
+      OVSX_PAT: ${{ secrets.OVSX_PAT }}
     steps:
       - uses: actions/checkout@v7
       - uses: actions/setup-node@v6
@@ -29,10 +31,8 @@ jobs:
       - name: Publicar no VS Code Marketplace (Trusted Publishing)
         run: npx vsce publish --oidc --packagePath *.vsix
       - name: Publicar no Open VSX (token, primeira versão)
-        if: ${{ secrets.OVSX_PAT != '' }}
-        env:
-          OVSX_PAT: ${{ secrets.OVSX_PAT }}
+        if: env.OVSX_PAT != ''
         run: npx ovsx publish *.vsix
       - name: Publicar no Open VSX (Trusted Publishing)
-        if: ${{ secrets.OVSX_PAT == '' }}
+        if: env.OVSX_PAT == ''
         run: npx ovsx publish --trusted-publishing --packagePath *.vsix
