@@ -1,4 +1,4 @@
-# Central Macatuba API LSP — extensão VS Code
+# Central Macatuba - API LSP — extensão VS Code
 
 Extensão do VS Code para o servidor de linguagem da API pública da
 **Central Macatuba** ([`@centralmacatuba/api-lsp`](https://github.com/centralmacatuba/api-lsp)),
@@ -28,9 +28,9 @@ mesmo `.vsix`.
   `centralMacatuba.apiLsp.openapiPath`, `centralMacatuba.apiLsp.debug` e
   `centralMacatuba.apiLsp.trace.server`, enviadas em `initializationOptions`
   e sincronizadas por `didChangeConfiguration`.
-- Comando **Central Macatuba API LSP: Reiniciar servidor**.
+- Comando **Central Macatuba - API LSP: Reiniciar servidor**.
 - Identidade: publisher `centralmacatuba`, nome `centralmacatuba-api-lsp`,
-  exibição “Central Macatuba API LSP”, cores vermelho/preto/branco (`#FF0000`).
+  exibição “Central Macatuba - API LSP”, cores vermelho/preto/branco (`#FF0000`).
 - Versão inicial da extensão: **0.1.0**, com servidor 0.1.3 embutido.
   Atualizações do servidor chegam por bump da dependência (Dependabot semanal).
 
