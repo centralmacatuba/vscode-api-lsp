@@ -2,8 +2,9 @@ name: CI
 
 on:
   push:
-    branches: [principal, feat/vscode-extension]
+    branches: [principal]
   pull_request:
+    branches: [principal]
 
 permissions:
   contents: read
