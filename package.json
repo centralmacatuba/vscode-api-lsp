@@ -159,5 +159,8 @@
     "@vscode/vsce": "^4.1.1",
     "ovsx": "^1.5.0",
     "typescript": "^5.9.3"
+  },
+  "overrides": {
+    "minimatch@^10.2.6": "^11.0.8"
   }
 }
