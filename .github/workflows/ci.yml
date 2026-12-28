@@ -23,7 +23,7 @@ jobs:
       - run: npm run compile
       - run: npm test
       - run: npx vsce package
-      - uses: actions/upload-artifact@v6
+      - uses: actions/upload-artifact@v7
         with:
           name: vsix
           path: "*.vsix"
