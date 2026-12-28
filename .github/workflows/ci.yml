@@ -1,0 +1,29 @@
+name: CI
+
+on:
+  push:
+    branches: [principal, feat/vscode-extension]
+  pull_request:
+    branches: [principal]
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm run typecheck
+      - run: npm run compile
+      - run: npm test
+      - run: npx vsce package
+      - uses: actions/upload-artifact@v6
+        with:
+          name: vsix
+          path: "*.vsix"

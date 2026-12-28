@@ -1,0 +1,9 @@
+.vscode/**
+.github/**
+src/**
+tsconfig.json
+*.vsix
+node_modules/@centralmacatuba/api-lsp/src/**
+test/**
+assets/**
+.gitignore

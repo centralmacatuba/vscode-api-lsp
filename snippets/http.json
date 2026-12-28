@@ -1,0 +1,46 @@
+{
+  "Requisição GET": {
+    "prefix": "cm-get",
+    "body": [
+      "### $1",
+      "GET {{baseUrl}}/api/$2",
+      "Accept: application/json",
+      ""
+    ],
+    "description": "Requisição GET à API pública da Central Macatuba"
+  },
+  "Requisição com parâmetros": {
+    "prefix": "cm-get-params",
+    "body": [
+      "### $1",
+      "GET {{baseUrl}}/api/$2?$3=$4",
+      "Accept: application/json",
+      ""
+    ],
+    "description": "Requisição GET com parâmetros de consulta"
+  },
+  "Calendário (retorno)": {
+    "prefix": "cm-calendario",
+    "body": [
+      "### Calendário",
+      "GET {{baseUrl}}/api/calendario/gerar?retorno=${1|blob,url|}",
+      "Accept: application/json",
+      ""
+    ],
+    "description": "Calendário com retorno blob ou url"
+  },
+  "Variável de ambiente": {
+    "prefix": "cm-var",
+    "body": [
+      "@$1 = $2"
+    ],
+    "description": "Definição de variável para arquivos .http/.rest"
+  },
+  "Separador de requisição": {
+    "prefix": "cm-sep",
+    "body": [
+      "### $1"
+    ],
+    "description": "Separador nomeado entre requisições"
+  }
+}
