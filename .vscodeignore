@@ -6,3 +6,4 @@ tsconfig.json
 node_modules/@centralmacatuba/api-lsp/src/**
 test/**
 assets/**
+.gitignore
