@@ -1,4 +1,4 @@
-<p align="center"><img src="https://raw.githubusercontent.com/centralmacatuba/vscode-api-lsp/feat/vscode-extension/assets/logo.png" alt="Central Macatuba - API LSP" width="640"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/centralmacatuba/vscode-api-lsp/principal/assets/logo.png" alt="Central Macatuba - API LSP" width="640"></p>
 
 [![Servidor embutido](https://img.shields.io/badge/servidor-%40centralmacatuba%2Fapi--lsp%200.1.3-red)](https://www.npmjs.com/package/@centralmacatuba/api-lsp)
 [![Licença](https://img.shields.io/badge/licen%C3%A7a-MIT-black)](LICENSE)
