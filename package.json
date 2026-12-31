@@ -2,7 +2,7 @@
   "name": "centralmacatuba-api-lsp",
   "displayName": "Central Macatuba - API LSP",
   "description": "Inteligência estática da API pública da Central Macatuba em arquivos .http/.rest e workspaces TypeScript/JavaScript, via Language Server Protocol.",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "publisher": "centralmacatuba",
   "license": "MIT",
   "author": "Desenvolvedor EE <desenvolvedor.ee@desenvolvedoree.qzz.io> (https://desenvolvedoree.qzz.io)",
@@ -150,7 +150,7 @@
     "test": "node --test test/*.test.mjs"
   },
   "dependencies": {
-    "@centralmacatuba/api-lsp": "0.1.3",
+    "@centralmacatuba/api-lsp": "0.1.4",
     "vscode-languageclient": "^9.0.1"
   },
   "devDependencies": {
