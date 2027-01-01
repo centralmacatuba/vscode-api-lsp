@@ -1,4 +1,4 @@
-<p align="center"><img src="https://raw.githubusercontent.com/centralmacatuba/vscode-api-lsp/principal/assets/logo.png" alt="Central Macatuba - API LSP" width="640"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/central-macatuba/vscode-api-lsp/principal/assets/logo.png" alt="Central Macatuba - API LSP" width="640"></p>
 
 [![Servidor embutido](https://img.shields.io/badge/servidor-%40centralmacatuba%2Fapi--lsp%200.1.4-red)](https://www.npmjs.com/package/@centralmacatuba/api-lsp)
 [![Licença](https://img.shields.io/badge/licen%C3%A7a-MIT-black)](LICENSE)
@@ -6,7 +6,7 @@
 # Central Macatuba - API LSP
 
 Extensão do VS Code para o servidor de linguagem da API pública da
-**Central Macatuba** ([`@centralmacatuba/api-lsp`](https://github.com/centralmacatuba/api-lsp)),
+**Central Macatuba** ([`@centralmacatuba/api-lsp`](https://github.com/central-macatuba/api-lsp)),
 embutido na extensão — sem download na ativação.
 
 > A Central Macatuba é um projeto independente, desenvolvido pelo
