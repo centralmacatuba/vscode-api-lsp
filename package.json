@@ -8,11 +8,11 @@
   "author": "Desenvolvedor EE <desenvolvedor.ee@desenvolvedoree.qzz.io> (https://desenvolvedoree.qzz.io)",
   "repository": {
     "type": "git",
-    "url": "https://github.com/centralmacatuba/vscode-api-lsp.git"
+    "url": "https://github.com/central-macatuba/vscode-api-lsp.git"
   },
-  "homepage": "https://github.com/centralmacatuba/vscode-api-lsp#readme",
+  "homepage": "https://github.com/central-macatuba/vscode-api-lsp#readme",
   "bugs": {
-    "url": "https://github.com/centralmacatuba/vscode-api-lsp/issues"
+    "url": "https://github.com/central-macatuba/vscode-api-lsp/issues"
   },
   "icon": "icon.png",
   "galleryBanner": {
